@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "435042331818",
+    "project_id": "profile-testing-2ceee",
+    "storage_bucket": "profile-testing-2ceee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:435042331818:android:2ec81731e25432270bf4d3",
+        "android_client_info": {
+          "package_name": "com.example.profle_app_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqx2l_Axb7oCdSqh6Q3oHgOS2PzGtfdRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
